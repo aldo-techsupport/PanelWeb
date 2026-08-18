@@ -1,0 +1,1 @@
+import{On as e,Zn as t,b as n,k as r,mt as i}from"./B4b-2GOK.js";import{t as a}from"./CXZ2dsFI.js";var o=Object.assign(r({__name:`Skeleton`,props:{class:{type:[Boolean,null,String,Object,Array]}},setup(r){let o=r;return(r,s)=>(i(),n(`div`,{class:t(e(a)(`animate-pulse rounded-md bg-muted`,o.class))},null,2))}}),{__name:`UiSkeleton`});export{o as t};

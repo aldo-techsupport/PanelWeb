@@ -1,0 +1,47 @@
+﻿
+> build
+> nuxt build
+
+┌  [36mBuilding Nuxt for production...[39m
+│
+●  [32mNuxt [1m4.5.2[22m[39m[90m (with [39m[90mNitro [1m2.13.4[22m[39m[90m, Vite [1m8.2.1[22m[39m[90m and Vue [1m3.5.41[22m[39m[90m)[39m
+[90m[[90mnuxt:tailwindcss[90m][39m [36mℹ[39m Using Tailwind CSS from ~/assets/css/tailwind.css
+│
+●  Nitro preset: [36mnode-server[39m
+[36mℹ[39m Building client...
+[36mℹ[39m [36mvite v8.2.1 [32mbuilding client environment for production...[36m[39m
+[2K
+transforming...✓ 2948 modules transformed.
+node.exe : 
+At line:1 char:1
++ & "C:\nvm4w\nodejs/node.exe" "C:\nvm4w\nodejs/node_modules/npm/bin/np ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[41m[30m ERROR [39m[49m [31m✗[39m Build failed in 5.71s
+
+│
+■  Nuxt build error: Error: [31mBuild failed with 2 errors:
+│
+│  [31m[UNLOADABLE_DEPENDENCY] [0mCould not load app/pages/apache.vue
+│      [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m virtual:nuxt:node_modules%2F.cache%2Fnuxt%2F.nuxt%2Froutes.mjs:93:29 [38;5;246m][0m
+│      [38;5;246m│[0m
+│   [38;5;246m93 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mm[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m([0m[38;5;249m)[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249mi[0m[38;5;249mm[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m([0m"E:/MyProject/VendoraPanel/app/pages/apache.vue"[38;5;249m)[0m
+│   [38;5;240m   │[0m                             ────────────────────────┬───────────────────────  
+│   [38;5;240m   │[0m                                                     ╰───────────────────────── stream did not contain valid UTF-8
+│  [38;5;246m────╯[0m
+│
+│  [plugin vite:vue] E:/MyProject/VendoraPanel/app/pages/logs.vue:34:26
+│  RolldownError: Element is missing end tag.
+│  SyntaxError: Element is missing end tag.
+│      at createCompilerError (E:\MyProject\VendoraPanel\node_modules\@vue\compiler-core\dist\compiler-core.cjs.prod.js:1374:17)
+│      at emitError (E:\MyProject\VendoraPanel\node_modules\@vue\compiler-core\dist\compiler-core.cjs.prod.js:3001:5)
+│      at Object.onend (E:\MyProject\VendoraPanel\node_modules\@vue\compiler-core\dist\compiler-core.cjs.prod.js:2633:7)
+│      at Tokenizer.finish (E:\MyProject\VendoraPanel\node_modules\@vue\compiler-core\dist\compiler-core.cjs.prod.js:1246:14)
+│      at Tokenizer.parse (E:\MyProject\VendoraPanel\node_modules\@vue\compiler-core\dist\compiler-core.cjs.prod.js:1224:10)
+│      at Object.baseParse (E:\MyProject\VendoraPanel\node_modules\@vue\compiler-core\dist\compiler-core.cjs.prod.js:3033:13)
+│      at Object.parse (E:\MyProject\VendoraPanel\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.prod.js:668:23)
+│      at Object.parse$1 [as parse] (E:\MyProject\VendoraPanel\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1849:24)
+│      at createDescriptor (file:///E:/MyProject/VendoraPanel/node_modules/@vitejs/plugin-vue/dist/index.mjs:50:42)
+│      at transformMain (file:///E:/MyProject/VendoraPanel/node_modules/@vitejs/plugin-vue/dist/index.mjs:1352:33)[39m

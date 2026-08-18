@@ -1,0 +1,1 @@
+function e(e){return typeof structuredClone==`function`?structuredClone(e):JSON.parse(JSON.stringify(e))}var t=(e,t)=>Math.floor(e+Math.random()*(t-e));function n(e,n){let r=n??t(220,560);return new Promise(t=>setTimeout(()=>t(e()),r))}function r(e,n){let r=n??t(500,1100);return new Promise(t=>setTimeout(()=>t(e()),r))}export{r as n,n as r,e as t};

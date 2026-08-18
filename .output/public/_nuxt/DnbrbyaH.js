@@ -1,0 +1,1 @@
+function e(e){return new Date(Date.now()-e*6e4).toISOString()}function t(t){return e(t*60)}function n(e){return t(e*24)}function r(e){return new Date(Date.now()+e*864e5).toISOString()}export{e as i,r as n,t as r,n as t};
